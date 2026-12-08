@@ -28,7 +28,7 @@ Full stack engineer who builds complete products: Flutter mobile apps, Go and Dj
 - **2021–2023:** Java at TCS, development and automation testing
 - **2019–2020:** Python capstone project (M2M communication between manufacturing machines)
 - **2019–2020:** Java, self-learning for placements
-- **2014–2017:** C++, data structures and a minimal keyboard-driven Windows 7-style UI
+- **2014–2017:** C++, data structures and a minimal keyboard-driven Windows 7-style UI with file handling (create, open and edit files) and shutdown commands
 
 ## 🤝 Connect
 
